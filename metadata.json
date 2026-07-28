@@ -1,0 +1,6 @@
+{
+  "name": "BGMI Hub",
+  "description": "The ultimate BGMI community app for sharing and exploring sensitivity settings and interactive custom control layout builds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
